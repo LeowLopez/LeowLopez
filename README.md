@@ -1,94 +1,23 @@
-# 👋 Welcome to My Profile!
+Full-stack developer. I work mostly with JavaScript (Node.js and React) and Python, on top of MongoDB or PostgreSQL.
 
-I'm a full-stack developer passionate about creating innovative and scalable solutions. With experience across a wide range of technologies, I'm always seeking challenges that allow me to grow and contribute with meaningful impact.
+I build and run internal systems for a large organization, from the application down to the server it runs on:
 
----
+- **Geospatial platform:** ETL from Oracle and a document management system into PostGIS, an API that also feeds QGIS, and a map interface with role-based access.
+- **E-signature service:** signs PDFs, keeps the signature history and validates documents by hash and verification code.
+- **Document and demand management apps:** MERN stack, single sign-on, role-based permissions and multi-level approval flows.
+- **Skills registry:** collects professional skills and training, with a dashboard to search people and follow how their knowledge evolves.
+- **Planning tools:** a schedule and budget simulator for construction projects (Flask, MongoDB, Gantt views) and scheduled Python jobs that pull Oracle data into spreadsheets and forecast spending.
+- **Infrastructure and tooling:** Nginx, PM2 and GitHub Actions pipelines with rollback and backup scripts for staging and production, a central MkDocs site that gathers each project's docs, and a Chrome extension that automates document downloads from internal systems.
 
-## 🛠️ Tech Stack
+## Stack
 
-<div align="center">
+- **Languages:** JavaScript, Python, SQL, TypeScript
+- **Front end:** React, Material-UI, Leaflet
+- **Back end:** Node.js, Express, Flask, REST APIs
+- **Data:** MongoDB, PostgreSQL/PostGIS, Oracle
+- **Auth:** Keycloak (SSO, roles), JWT
+- **Testing and delivery:** Vitest, Supertest, GitHub Actions, Nginx, PM2, Docker, Linux
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Material-UI](https://img.shields.io/badge/Material--UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+## Contact
 
-</div>
-
----
-
-## 💡 What I Do
-
-✨ **Full-Stack Development** - Complete development from backend to frontend
-
-🔒 **Security** - Implementation of authentication, authorization, and data encryption
-
-📱 **Mobile** - Building responsive and native applications with React Native
-
-🗄️ **Databases** - MongoDB, relational, and non-relational schema design and optimization
-
-📊 **RESTful APIs** - Design and construction of scalable and well-documented APIs
-
-🎯 **DevOps** - Docker containerization and deploy automation
-
----
-
-## 🎓 Expertise
-
-<table>
-  <tr>
-    <td align="center">
-      <strong>Frontend</strong><br>
-      React • React Native<br>Material-UI • Responsive Design<br>TypeScript • CSS/SCSS
-    </td>
-    <td align="center">
-      <strong>Backend</strong><br>
-      Node.js • Express<br>Python • Flask<br>RESTful API Design
-    </td>
-    <td align="center">
-      <strong>Databases</strong><br>
-      MongoDB • Mongoose<br>Query Optimization<br>Schema Design
-    </td>
-    <td align="center">
-      <strong>DevOps & Tools</strong><br>
-      Docker • Git<br>Authentication (Keycloak)<br>JWT • OAuth
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=LeowLopez&theme=dark)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonnyo)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leowlopez@live.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LeowLopez)
-
-</div>
-
----
-
-## 📈 Goals
-
-- 🚀 Continue evolving as a full-stack developer
-- 🌟 Contribute more to open-source projects
-- 💼 Work on products that positively impact lives
-- 🎓 Share knowledge through articles
----
+[LinkedIn](https://www.linkedin.com/in/leonnyo) · [Email](mailto:leowlopez@live.com)
